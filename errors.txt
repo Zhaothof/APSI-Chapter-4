@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/chapter1.rpy", line 589: end of line expected.
+    show dur_talk at Position(xalign=0.5, yalign=0.2), napas berat with dissolve
+                                                             ^
+
+Ren'Py Version: Ren'Py 8.5.2.26010301
+Sat May 30 02:16:19 2026
